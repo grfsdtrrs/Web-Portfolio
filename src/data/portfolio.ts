@@ -22,7 +22,7 @@ export const navItems: NavItem[] = [
 
 export const profile: Profile = {
   name: "Sophia Nicole Grefaldo",
-  image: "/images/Profile/sng.jpg",
+  image: "/images/Profile/sng_2.jpg",
   headline:
     "Computer Science Graduate with a passion for software development, machine learning, and multimedia design",
   about:
@@ -197,7 +197,7 @@ export const projects: Project[] = [
     contribution:
       "Full-stack development of the TensorFlow Lite model and the offline-first Android app.",
     stack: ["Kotlin", "TensorFlow Lite", "Android Studio", "Json"],
-    demoUrl: "#",
+    demoUrl: "https://youtu.be/JAT-IDny1B4",
     repoUrl: "#"
   },
   {
